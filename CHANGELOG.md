@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [2.2.13] - 2026-12-04
+
+### Changed
+
+- Updated the bundled screen mirroring tool, scrcpy, from 3.2 to 4.0 on macOS and Windows. This includes an upstream fix for color conversion in the mirroring window.
+
 ## [2.2.12] - 2026-11-13
 
 ### Fixed

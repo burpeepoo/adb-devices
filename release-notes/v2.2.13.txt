@@ -1,0 +1,9 @@
+en-US:
+ADB Manager 2.2.13 updates scrcpy, the built-in screen mirroring tool, from 3.2 to 4.0 on macOS and Windows.
+
+- The update includes a scrcpy fix for color conversion in the mirroring window.
+
+zh-CN:
+ADB Manager 2.2.13 将 macOS 和 Windows 版的内置投屏工具 scrcpy 从 3.2 升级到 4.0。
+
+- 新版 scrcpy 修复了投屏窗口的一项色彩转换问题。
